@@ -1,5 +1,7 @@
 # Class Diagram
-<img width="637" height="692" alt="SpareB BClassDiagramSprint1" src="https://github.com/user-attachments/assets/6d1ba46d-33ab-4e34-bf6e-efb07a59114f" />
+
+<img width="637" height="672" alt="SpareB BClassDiagramSprint1" src="https://github.com/user-attachments/assets/2d92aa20-ded0-40d8-830f-b2af3acf860f" />
+
 
 ## OOP Principles Used
 Abstraction - Implemented through the abstract Accommodation class, which defines shared properties and behaviour.

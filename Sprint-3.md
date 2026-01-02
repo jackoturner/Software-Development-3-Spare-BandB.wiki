@@ -1,14 +1,14 @@
-Sprint 3 GUI Documentation
+# Sprint 3 GUI Documentation
 
-Schematic
+## Schematic
 
 <img width="822" height="509" alt="Screenshot 2026-01-02 at 21 38 08" src="https://github.com/user-attachments/assets/9191de91-fd9b-46d1-b469-71d602e13804" />
 
-Class Diagram
+## Class Diagram
 
 <img width="1458" height="797" alt="Sprint3GUIDocDiagram" src="https://github.com/user-attachments/assets/a35a8bfa-36fe-4deb-9e96-c9bc25f1c243" />
 
-Documentation
+## Documentation
 
 - Developed a graphical user interface using JavaFX to provide an interactive front-end for the SpareB&B booking system.
 - Implemented a master–detail layout using JavaFX layout containers (VBox, HBox) to clearly separate users, accommodations, and system actions.
@@ -38,13 +38,13 @@ Documentation
 - Ensured the User Details panel always reflects the latest booking state (shows "No current bookings" correctly after release)
 - I ran into a persistent bug in my SpareB&B system: after booking and then releasing an accommodation, the User Details panel still showed the old booking instead of "No current bookings." I initially tried fixing it in the GUI by forcing refreshes after booking or releasing, but the updates remained inconsistent. Eventually, I traced the problem to the BookingManager class—when releaseBooking was called, it cancelled the booking and freed the accommodation but left the cancelled Booking object in the master list. Even though getBookingsForUser filtered out inactive bookings, this stale data caused issues. Adding bookings.remove(found) to fully delete the cancelled entry cleaned up the data model, allowing the GUI's simple refresh calls to work perfectly and display the correct "No current bookings" message every time.
 
-Finished Application
+## Finished Application
 
 <img width="1128" height="678" alt="Screenshot 2026-01-02 at 21 39 52" src="https://github.com/user-attachments/assets/3ea47912-bfb0-4db2-9aea-8f2d2cbea71c" />
 
 <img width="1128" height="678" alt="Screenshot 2026-01-02 at 21 40 22" src="https://github.com/user-attachments/assets/0f9c2028-c98c-4bdb-8ed5-f0499d9bdd55" />
 
-User Stories
+## User Stories
 
 - As a user, I want to view a list of available accommodations in a graphical interface, so that I can easily browse bookable items.
 - As a user, I want to select an accommodation from a list, so that I can attempt to book it.
@@ -54,7 +54,7 @@ User Stories
 - As a system operator, I want the GUI to reuse the Sprint 2 booking logic, so that business rules remain consistent.
 - As a developer, I want to use Java Streams to filter or display data efficiently, so that the code is concise and readable.
 
-Programming Paradigms
+## Programming Paradigms
 
 - The system is built using object-oriented programming by representing core concepts as classes, such as User, Accommodation, Booking, and their subclasses (Flat, Hotel, LuxuryVilla). For example, the GUI interacts with these objects in MainGUI.java when creating bookings using BookingManager.makeBooking(user, acc).
 
